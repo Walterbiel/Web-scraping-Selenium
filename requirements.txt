@@ -1,0 +1,31 @@
+# ==============================================================
+# requirements.txt — Dependências do projeto
+# Instale com: pip install -r requirements.txt
+# ==============================================================
+
+# --- Selenium: biblioteca principal de automação web ---
+selenium==4.18.1
+
+# --- WebDriver Manager: baixa e gerencia o ChromeDriver automaticamente ---
+webdriver-manager==4.0.1
+
+# --- Requests: para verificar robots.txt e fazer requisições HTTP simples ---
+requests==2.31.0
+
+# --- BeautifulSoup4: para parsear HTML (complemento ao Selenium) ---
+beautifulsoup4==4.12.3
+
+# --- Pandas: para manipular e exportar dados tabulares ---
+pandas==2.2.1
+
+# --- Fake UserAgent: para rotacionar user-agents nas requisições ---
+fake-useragent==1.4.0
+
+# --- Python-dotenv: para carregar variáveis de ambiente do .env ---
+python-dotenv==1.0.1
+
+# --- Pytest: para testes automatizados ---
+pytest==8.1.1
+
+# --- Openpyxl: para exportar dados para Excel (usado pelo pandas) ---
+openpyxl==3.1.2

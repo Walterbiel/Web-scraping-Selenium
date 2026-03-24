@@ -1,0 +1,63 @@
+# ==============================================================
+# .gitignore — Web Scraping com Selenium
+# Arquivos e pastas ignorados pelo Git
+# ==============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# --- Ambientes virtuais ---
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# --- Variáveis de ambiente (nunca commitar credenciais!) ---
+.env
+.env.local
+.env.*.local
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+*.sublime-workspace
+*.swp
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Dados de saída (gerados em tempo de execução) ---
+data/output/*.csv
+data/output/*.json
+data/output/*.db
+data/output/*.sqlite
+
+# --- Screenshots geradas ---
+data/screenshots/*.png
+data/screenshots/*.jpg
+
+# --- Logs ---
+*.log
+logs/
+
+# --- WebDrivers baixados manualmente ---
+drivers/
+chromedriver
+geckodriver
+chromedriver.exe
+geckodriver.exe
